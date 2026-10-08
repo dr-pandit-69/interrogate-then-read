@@ -1,0 +1,16 @@
+{
+ "summ_k": {
+  "scienceworld": 134,
+  "webshop": 140
+ },
+ "main_reader": "decider-2b",
+ "mask_w": {
+  "scienceworld": 3,
+  "webshop": 3
+ },
+ "sciworld_step_limit": 60,
+ "L_bar": {
+  "scienceworld": 39.2,
+  "webshop": 204.8
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "sciw": {
+  "full": {
+   "seeds": {
+    "0": "scienceworld_test_full_s0",
+    "1": "scienceworld_test_full_s1",
+    "2": "scienceworld_test_full_s2"
+   },
+   "reused": "v1"
+  },
+  "itr3": {
+   "seeds": {
+    "0": "sciw_test_itr3_s0",
+    "1": "sciw_test_itr3_s1",
+    "2": "sciw_test_itr3_s2"
+   }
+  }
+ },
+ "webhtml": {
+  "full": {
+   "seeds": {
+    "0": "webhtml_test_full_s0",
+    "1": "webhtml_test_full_s1",
+    "2": "webhtml_test_full_s2"
+   }
+  },
+  "itr3": {
+   "seeds": {
+    "0": "webhtml_test_itr3_s0",
+    "1": "webhtml_test_itr3_s1",
+    "2": "webhtml_test_itr3_s2"
+   }
+  }
+ }
+}

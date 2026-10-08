@@ -1,0 +1,239 @@
+{
+ "settings": [
+  "alf",
+  "sciw",
+  "webhtml"
+ ],
+ "a6": {
+  "dc_map": {},
+  "tau_d": 0.7,
+  "veto": {}
+ },
+ "L0": 58,
+ "repair": "ladder",
+ "tau_r": 0.7,
+ "stall": false,
+ "repair_map": {
+  "sciw": true,
+  "web": true,
+  "webhtml": true
+ },
+ "fuzzy_thr": 90.0,
+ "card_variant_web": "a1",
+ "summ_k": 60,
+ "mask_w": {
+  "sciw": 3,
+  "web": 3,
+  "webhtml": 1
+ },
+ "webhtml_n": 500,
+ "methods": {
+  "fullR_s1": {
+   "sciw": {
+    "method": "full_r",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "full_r",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "fullR_fuzzy": {
+   "sciw": {
+    "method": "full_r_fuzzy",
+    "repair": "fuzzy",
+    "fuzzy_thr": 90.0,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "full_r_fuzzy",
+    "repair": "fuzzy",
+    "fuzzy_thr": 90.0,
+    "_cls": "cards"
+   }
+  },
+  "fulllist": {},
+  "itr3": {
+   "sciw": {
+    "method": "itr3",
+    "obs_mode": "gate",
+    "controller": "./configs/main/controller_sciw.pkl",
+    "theta": 0.7190546921805397,
+    "read_rate_label": "60",
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "itr3",
+    "obs_mode": "gate",
+    "controller": "./configs/main/controller_webhtml.pkl",
+    "theta": 0.5322916853519987,
+    "read_rate_label": "60",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "itr3_noR": {
+   "sciw": {
+    "method": "itr3_noR",
+    "obs_mode": "gate",
+    "controller": "./configs/main/controller_sciw.pkl",
+    "theta": 0.7190546921805397,
+    "read_rate_label": "60",
+    "L0": 58,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "itr3_noR",
+    "obs_mode": "gate",
+    "controller": "./configs/main/controller_webhtml.pkl",
+    "theta": 0.5322916853519987,
+    "read_rate_label": "60",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "_cls": "cards"
+   }
+  },
+  "never3": {
+   "sciw": {
+    "method": "never3",
+    "obs_mode": "never",
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "never3",
+    "obs_mode": "never",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "thresh3": {
+   "sciw": {
+    "method": "thresh3",
+    "obs_mode": "thresh",
+    "tau": 0.5857362921755401,
+    "read_rate_label": "60",
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "thresh3",
+    "obs_mode": "thresh",
+    "tau": 0.4997066467912986,
+    "read_rate_label": "30",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "rand3": {
+   "sciw": {
+    "method": "rand3",
+    "obs_mode": "rand",
+    "rand_rate": 0.3333333333333333,
+    "rand_rate_source": "sciw_D30_itr3r60_s0p5: realised non-forced read rate over 162 controller decisions (P5)",
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "rand3",
+    "obs_mode": "rand",
+    "rand_rate": 0.6470588235294118,
+    "rand_rate_source": "webhtml_F30_itr3r60_s0p5: realised non-forced read rate over 119 controller decisions (P5)",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "llm_read3": {
+   "sciw": {
+    "method": "llm_read3",
+    "obs_mode": "llm_read",
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "llm_read3",
+    "obs_mode": "llm_read",
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "summ3": {
+   "sciw": {
+    "method": "summ3",
+    "obs_mode": "summ",
+    "summ_k": 60,
+    "L0": 58,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "s1_menu": true,
+    "_cls": "cards"
+   },
+   "webhtml": {
+    "method": "summ3",
+    "obs_mode": "summ",
+    "summ_k": 60,
+    "L0": 58,
+    "card_variant": "a1",
+    "option_line": true,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "_cls": "cards"
+   }
+  },
+  "full": {
+   "webhtml": {
+    "method": "full",
+    "_cls": "full"
+   }
+  },
+  "mask": {
+   "webhtml": {
+    "method": "mask",
+    "mask_w": 1,
+    "_cls": "full"
+   }
+  }
+ }
+}

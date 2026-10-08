@@ -1,0 +1,11 @@
+export ITR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export HF_HOME=${HF_HOME:-$ITR/hf_cache}
+export HF_HUB_DISABLE_PROGRESS_BARS=1 HF_HUB_ENABLE_HF_TRANSFER=0
+export PIP_NO_INPUT=1 GIT_TERMINAL_PROMPT=0 DEBIAN_FRONTEND=noninteractive
+export UV_CACHE_DIR=$ITR/.uv_cache UV_PYTHON_INSTALL_DIR=$ITR/opt/python UV_NO_PROGRESS=1 UV_LINK_MODE=hardlink
+export TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+export VLLM_NO_USAGE_STATS=1 DO_NOT_TRACK=1
+export PATH=$HOME/.local/bin:$PATH
+[ -n "${HF_TOKEN:-}" ] && export HUGGING_FACE_HUB_TOKEN="$HF_TOKEN"
+export VLLM_CACHE_ROOT=$ITR/.cache/vllm TRITON_CACHE_DIR=$ITR/.cache/triton TORCHINDUCTOR_CACHE_DIR=$ITR/.cache/inductor
+export XDG_CACHE_HOME=$ITR/.cache FLASHINFER_WORKSPACE_BASE=$ITR/.cache/flashinfer

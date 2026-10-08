@@ -1,0 +1,149 @@
+[
+ {
+  "run_id": "lat4_medagent_full",
+  "setting": "medagent",
+  "label": "full",
+  "bench": "medagent",
+  "cls": "extended",
+  "cfg": {
+   "method": "full",
+   "agent_max_tokens": 512
+  },
+  "env_mode": "medagent",
+  "episodes": [
+   "task9_25",
+   "task10_25",
+   "task1_19",
+   "task7_5",
+   "task2_10",
+   "task2_17",
+   "task6_5",
+   "task10_24",
+   "task4_30",
+   "task5_1",
+   "task4_16"
+  ],
+  "split": "latency"
+ },
+ {
+  "run_id": "lat4_medagent_itrv3",
+  "setting": "medagent",
+  "label": "itr_main",
+  "bench": "medagent",
+  "cls": "extended",
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "env_mode": "medagent",
+  "episodes": [
+   "task9_25",
+   "task10_25",
+   "task1_19",
+   "task7_5",
+   "task2_10",
+   "task2_17",
+   "task6_5",
+   "task10_24",
+   "task4_30",
+   "task5_1",
+   "task4_16"
+  ],
+  "split": "latency"
+ },
+ {
+  "run_id": "lat4_medagent_never",
+  "setting": "medagent",
+  "label": "never",
+  "bench": "medagent",
+  "cls": "extended",
+  "cfg": {
+   "method": "never4",
+   "obs_mode": "never",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "env_mode": "medagent",
+  "episodes": [
+   "task9_25",
+   "task10_25",
+   "task1_19",
+   "task7_5",
+   "task2_10",
+   "task2_17",
+   "task6_5",
+   "task10_24",
+   "task4_30",
+   "task5_1",
+   "task4_16"
+  ],
+  "split": "latency"
+ },
+ {
+  "run_id": "lat4_medagent_thresh",
+  "setting": "medagent",
+  "label": "thresh",
+  "bench": "medagent",
+  "cls": "extended",
+  "cfg": {
+   "method": "thresh4",
+   "obs_mode": "thresh",
+   "tau": 0.6225317120552063,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "env_mode": "medagent",
+  "episodes": [
+   "task9_25",
+   "task10_25",
+   "task1_19",
+   "task7_5",
+   "task2_10",
+   "task2_17",
+   "task6_5",
+   "task10_24",
+   "task4_30",
+   "task5_1",
+   "task4_16"
+  ],
+  "split": "latency"
+ },
+ {
+  "run_id": "lat4_medagent_mask",
+  "setting": "medagent",
+  "label": "mask",
+  "bench": "medagent",
+  "cls": "extended",
+  "cfg": {
+   "method": "mask",
+   "obs_mode": "mask",
+   "mask_w": 1,
+   "agent_max_tokens": 512
+  },
+  "env_mode": "medagent",
+  "episodes": [
+   "task9_25",
+   "task10_25",
+   "task1_19",
+   "task7_5",
+   "task2_10",
+   "task2_17",
+   "task6_5",
+   "task10_24",
+   "task4_30",
+   "task5_1",
+   "task4_16"
+  ],
+  "split": "latency"
+ }
+]

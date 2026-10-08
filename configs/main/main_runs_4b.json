@@ -1,0 +1,31 @@
+{
+ "sciw": {
+  "full": {
+   "seeds": {
+    "0": "scienceworld_test_full_q4b_s0"
+   },
+   "agent": "4b",
+   "reused": "v1"
+  },
+  "itr3": {
+   "seeds": {
+    "0": "sciw_test_itr3_q4b_s0"
+   },
+   "agent": "4b"
+  }
+ },
+ "webhtml": {
+  "full": {
+   "seeds": {
+    "0": "webhtml_test_full_q4b_s0"
+   },
+   "agent": "4b"
+  },
+  "itr3": {
+   "seeds": {
+    "0": "webhtml_test_itr3_q4b_s0"
+   },
+   "agent": "4b"
+  }
+ }
+}

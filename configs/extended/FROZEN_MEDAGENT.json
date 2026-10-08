@@ -1,0 +1,205 @@
+{
+ "settings": {
+  "medagent": {
+   "frozen_at": "2026-10-07T08:46:20Z",
+   "repair_on": true,
+   "a2_reference": "medagent_dev_fullR_s0",
+   "itr_read_rate_label": "0",
+   "controller_sha": "88ae781792b8914a",
+   "itr": {
+    "method": "itr4",
+    "obs_mode": "gate",
+    "dtv": true,
+    "controller": "./configs/extended/controller_medagent.pkl",
+    "theta": Infinity,
+    "read_rate_label": "0",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "itr_noR": {
+    "method": "itr4_noR",
+    "obs_mode": "gate",
+    "dtv": true,
+    "controller": "./configs/extended/controller_medagent.pkl",
+    "theta": Infinity,
+    "read_rate_label": "0",
+    "agent_max_tokens": 512
+   },
+   "thresh": {
+    "method": "thresh4",
+    "obs_mode": "thresh",
+    "tau": 0.6225317120552063,
+    "read_rate_label": "60",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "rand": {
+    "method": "rand4",
+    "obs_mode": "rand",
+    "rand_rate": 0.0,
+    "rand_rate_source": "medagent_dev_itr4r0_s0: realised non-forced read rate over 81 controller decisions (dev)",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "length": {
+    "method": "length4",
+    "obs_mode": "length",
+    "len_thr": Infinity,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "never": {
+    "method": "never4",
+    "obs_mode": "never",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "llm_read": {
+    "method": "llm_read4",
+    "obs_mode": "llm_read",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "summ": {
+    "method": "summ4",
+    "obs_mode": "summ",
+    "summ_k": 60,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "full": {
+    "method": "full",
+    "agent_max_tokens": 512
+   },
+   "fullR": {
+    "method": "full_r",
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   },
+   "mask1": {
+    "method": "mask",
+    "obs_mode": "mask",
+    "mask_w": 1,
+    "agent_max_tokens": 512
+   },
+   "maskR": {
+    "method": "mask_r",
+    "obs_mode": "mask",
+    "mask_w": 1,
+    "repair": "s1",
+    "tau_r": 0.7,
+    "agent_max_tokens": 512
+   }
+  }
+ },
+ "readers": {
+  "dec4b": {
+   "medagent": {
+    "reader": "decider-4b",
+    "choice": "r0",
+    "cfg": {
+     "method": "itr4_dec4b",
+     "obs_mode": "gate",
+     "dtv": true,
+     "controller": "./configs/extended/controller_medagent_dec4b.pkl",
+     "theta": Infinity,
+     "read_rate_label": "0",
+     "reader": "decider-4b",
+     "repair": "s1",
+     "tau_r": 0.7
+    },
+    "realised_dev_read_rate": 0.0,
+    "decisions": 83,
+    "frozen_at": "2026-10-07T15:38:44Z"
+   }
+  },
+  "laya": {
+   "medagent": {
+    "reader": "laya",
+    "choice": "r0",
+    "cfg": {
+     "method": "itr4_laya",
+     "obs_mode": "gate",
+     "dtv": true,
+     "controller": "./configs/extended/controller_medagent_laya.pkl",
+     "theta": Infinity,
+     "read_rate_label": "0",
+     "reader": "laya",
+     "repair": "s1",
+     "tau_r": 0.7
+    },
+    "realised_dev_read_rate": 0.0,
+    "decisions": 3,
+    "frozen_at": "2026-10-07T15:39:12Z"
+   }
+  },
+  "self": {
+   "medagent": {
+    "reader": "self",
+    "choice": "r0",
+    "cfg": {
+     "method": "itr4_self",
+     "obs_mode": "gate",
+     "dtv": true,
+     "controller": "./configs/extended/controller_medagent_self.pkl",
+     "theta": Infinity,
+     "read_rate_label": "0",
+     "reader": "self",
+     "repair": "s1",
+     "tau_r": 0.7
+    },
+    "realised_dev_read_rate": 0.0,
+    "decisions": 78,
+    "frozen_at": "2026-10-07T16:04:04Z"
+   }
+  },
+  "intern": {
+   "medagent": {
+    "reader": "intern-decision-4b",
+    "choice": "r0",
+    "cfg": {
+     "method": "itr4_intern",
+     "obs_mode": "gate",
+     "dtv": true,
+     "controller": "./configs/extended/controller_medagent_intern.pkl",
+     "theta": Infinity,
+     "read_rate_label": "0",
+     "reader": "intern-decision-4b",
+     "repair": "s1",
+     "tau_r": 0.7
+    },
+    "realised_dev_read_rate": 0.0,
+    "decisions": 85,
+    "frozen_at": "2026-10-07T17:18:54Z"
+   }
+  },
+  "kev": {
+   "medagent": {
+    "reader": "kev-0.8b",
+    "choice": "r0",
+    "cfg": {
+     "method": "itr4_kev",
+     "obs_mode": "gate",
+     "dtv": true,
+     "controller": "./configs/extended/controller_medagent_kev.pkl",
+     "theta": Infinity,
+     "read_rate_label": "0",
+     "reader": "kev-0.8b",
+     "repair": "s1",
+     "tau_r": 0.7
+    },
+    "realised_dev_read_rate": 0.0,
+    "decisions": 71,
+    "frozen_at": "2026-10-07T17:58:14Z"
+   }
+  }
+ }
+}

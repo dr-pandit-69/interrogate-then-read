@@ -1,0 +1,138 @@
+{
+ "sciw": {
+  "full": {
+   "seeds": {
+    "0": "scienceworld_test_full_s0"
+   },
+   "reused": "v1"
+  },
+  "mask": {
+   "seeds": {
+    "0": "scienceworld_test_mask_s0"
+   },
+   "reused": "v1"
+  },
+  "fullR_s1": {
+   "seeds": {
+    "0": "sciw_test_fullR_s1_s0"
+   }
+  },
+  "fullR_fuzzy": {
+   "seeds": {
+    "0": "sciw_test_fullR_fuzzy_s0"
+   }
+  },
+  "itr3": {
+   "seeds": {
+    "0": "sciw_test_itr3_s0"
+   }
+  },
+  "itr3_noR": {
+   "seeds": {
+    "0": "sciw_test_itr3_noR_s0"
+   }
+  },
+  "never3": {
+   "seeds": {
+    "0": "sciw_test_never3_s0"
+   }
+  },
+  "thresh3": {
+   "seeds": {
+    "0": "sciw_test_thresh3_s0"
+   }
+  },
+  "rand3": {
+   "seeds": {
+    "0": "sciw_test_rand3_s0"
+   }
+  },
+  "llm_read3": {
+   "seeds": {
+    "0": "sciw_test_llm_read3_s0"
+   }
+  },
+  "summ3": {
+   "seeds": {
+    "0": "sciw_test_summ3_s0"
+   }
+  },
+  "maskR": {
+   "seeds": {
+    "0": "sciw_test_maskR_s0"
+   }
+  },
+  "itr3mask": {
+   "seeds": {
+    "0": "sciw_test_itr3mask_s0"
+   }
+  },
+  "fullR_s1_nomenu": {
+   "seeds": {
+    "0": "sciw_test_fullR_s1_nomenu_s0"
+   }
+  }
+ },
+ "webhtml": {
+  "fullR_s1": {
+   "seeds": {
+    "0": "webhtml_test_fullR_s1_s0"
+   }
+  },
+  "fullR_fuzzy": {
+   "seeds": {
+    "0": "webhtml_test_fullR_fuzzy_s0"
+   }
+  },
+  "itr3": {
+   "seeds": {
+    "0": "webhtml_test_itr3_s0"
+   }
+  },
+  "itr3_noR": {
+   "seeds": {
+    "0": "webhtml_test_itr3_noR_s0"
+   }
+  },
+  "never3": {
+   "seeds": {
+    "0": "webhtml_test_never3_s0"
+   }
+  },
+  "thresh3": {
+   "seeds": {
+    "0": "webhtml_test_thresh3_s0"
+   }
+  },
+  "rand3": {
+   "seeds": {
+    "0": "webhtml_test_rand3_s0"
+   }
+  },
+  "llm_read3": {
+   "seeds": {
+    "0": "webhtml_test_llm_read3_s0"
+   }
+  },
+  "summ3": {
+   "seeds": {
+    "0": "webhtml_test_summ3_s0"
+   }
+  },
+  "full": {
+   "seeds": {
+    "0": "webhtml_test_full_s0"
+   }
+  },
+  "mask": {
+   "seeds": {
+    "0": "webhtml_test_mask_s0"
+   }
+  },
+  "maskR": {
+   "seeds": {
+    "0": "webhtml_test_maskR_s0"
+   }
+  }
+ }
+}

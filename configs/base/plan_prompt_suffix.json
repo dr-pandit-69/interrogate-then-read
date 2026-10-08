@@ -1,0 +1,19 @@
+{
+ "template": "\n\n[Plan mode] Answer in exactly this format:\nThought: <one or two sentences>\nAction: <the one action to execute now>\nNext: <action> | <action> | ... (0 to {k1} further actions you will take after this one, in order; stop before any action whose details you cannot know yet; write 'Next: none' if you cannot plan further)\nExpect: [i] <yes/no question about the observation after action i (1 = the Action, 2 = the first Next action, ...)> = yes|no ; ... (at most {m}; what you expect to observe if the plan works)\nExample:\n{example}",
+ "examples": {
+  "scienceworld": "Thought: The kitchen is reached through the hallway; I go there and look around.\nAction: open door to hallway\nNext: go to hallway | open door to kitchen | go to kitchen | look around\nExpect: [1] Is the door to the hallway open? = yes ; [2] Am I in the hallway? = yes ; [4] Am I in the kitchen? = yes",
+  "webshop": "Thought: This item matches; I select the options from the instruction and buy it.\nAction: click[bright citrus]\nNext: click[3 ounce (pack of 1)] | click[Buy Now]\nExpect: [1] Is the bright citrus option selected? = yes ; [2] Is the 3 ounce (pack of 1) option selected? = yes"
+ },
+ "k": 5,
+ "m": 3,
+ "max_tokens": 256,
+ "rendered": {
+  "scienceworld": "\n\n[Plan mode] Answer in exactly this format:\nThought: <one or two sentences>\nAction: <the one action to execute now>\nNext: <action> | <action> | ... (0 to 4 further actions you will take after this one, in order; stop before any action whose details you cannot know yet; write 'Next: none' if you cannot plan further)\nExpect: [i] <yes/no question about the observation after action i (1 = the Action, 2 = the first Next action, ...)> = yes|no ; ... (at most 3; what you expect to observe if the plan works)\nExample:\nThought: The kitchen is reached through the hallway; I go there and look around.\nAction: open door to hallway\nNext: go to hallway | open door to kitchen | go to kitchen | look around\nExpect: [1] Is the door to the hallway open? = yes ; [2] Am I in the hallway? = yes ; [4] Am I in the kitchen? = yes",
+  "webshop": "\n\n[Plan mode] Answer in exactly this format:\nThought: <one or two sentences>\nAction: <the one action to execute now>\nNext: <action> | <action> | ... (0 to 4 further actions you will take after this one, in order; stop before any action whose details you cannot know yet; write 'Next: none' if you cannot plan further)\nExpect: [i] <yes/no question about the observation after action i (1 = the Action, 2 = the first Next action, ...)> = yes|no ; ... (at most 3; what you expect to observe if the plan works)\nExample:\nThought: This item matches; I select the options from the instruction and buy it.\nAction: click[bright citrus]\nNext: click[3 ounce (pack of 1)] | click[Buy Now]\nExpect: [1] Is the bright citrus option selected? = yes ; [2] Is the 3 ounce (pack of 1) option selected? = yes"
+ },
+ "tokens": {
+  "scienceworld": 223,
+  "webshop": 220
+ },
+ "sha256": "52d0cc78ffb9d227"
+}

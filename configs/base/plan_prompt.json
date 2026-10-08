@@ -1,0 +1,19 @@
+{
+ "template": "\n\n[Plan mode] This time, instead of a single action, plan ahead. Answer in exactly this format:\nThought: <one or two sentences>\nPlan: <action> | <action> | ... (1 to {k} valid actions in the order you will execute them; the first one is executed now; stop the plan before any action whose details you cannot know yet)\nExpect: [i] <yes/no question about the observation after plan action i> = yes|no ; ... (at most {m}; what you expect to observe if the plan works)\nExample:\n{example}",
+ "examples": {
+  "scienceworld": "Thought: The kitchen is reached through the hallway; I go there and look around.\nPlan: open door to hallway | go to hallway | open door to kitchen | go to kitchen | look around\nExpect: [1] Is the door to the hallway open? = yes ; [2] Am I in the hallway? = yes ; [4] Am I in the kitchen? = yes",
+  "webshop": "Thought: I search with the key attributes of the instruction.\nPlan: search[3 ounce bright citrus deodorant sensitive skin]\nExpect: [1] Do the results include a bright citrus deodorant under 50 dollars? = yes\n(later, on a matching item page)\nThought: This item matches; I select the options from the instruction and buy it.\nPlan: click[bright citrus] | click[3 ounce (pack of 1)] | click[Buy Now]\nExpect: [1] Is the price below 50 dollars? = yes ; [2] Is the 3 ounce (pack of 1) option selected? = yes"
+ },
+ "k": 5,
+ "m": 3,
+ "max_tokens": 256,
+ "rendered": {
+  "scienceworld": "\n\n[Plan mode] This time, instead of a single action, plan ahead. Answer in exactly this format:\nThought: <one or two sentences>\nPlan: <action> | <action> | ... (1 to 5 valid actions in the order you will execute them; the first one is executed now; stop the plan before any action whose details you cannot know yet)\nExpect: [i] <yes/no question about the observation after plan action i> = yes|no ; ... (at most 3; what you expect to observe if the plan works)\nExample:\nThought: The kitchen is reached through the hallway; I go there and look around.\nPlan: open door to hallway | go to hallway | open door to kitchen | go to kitchen | look around\nExpect: [1] Is the door to the hallway open? = yes ; [2] Am I in the hallway? = yes ; [4] Am I in the kitchen? = yes",
+  "webshop": "\n\n[Plan mode] This time, instead of a single action, plan ahead. Answer in exactly this format:\nThought: <one or two sentences>\nPlan: <action> | <action> | ... (1 to 5 valid actions in the order you will execute them; the first one is executed now; stop the plan before any action whose details you cannot know yet)\nExpect: [i] <yes/no question about the observation after plan action i> = yes|no ; ... (at most 3; what you expect to observe if the plan works)\nExample:\nThought: I search with the key attributes of the instruction.\nPlan: search[3 ounce bright citrus deodorant sensitive skin]\nExpect: [1] Do the results include a bright citrus deodorant under 50 dollars? = yes\n(later, on a matching item page)\nThought: This item matches; I select the options from the instruction and buy it.\nPlan: click[bright citrus] | click[3 ounce (pack of 1)] | click[Buy Now]\nExpect: [1] Is the price below 50 dollars? = yes ; [2] Is the 3 ounce (pack of 1) option selected? = yes"
+ },
+ "tokens": {
+  "scienceworld": 203,
+  "webshop": 264
+ },
+ "sha256": "5ed962abc28e254f"
+}

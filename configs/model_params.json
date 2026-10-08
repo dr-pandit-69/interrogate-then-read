@@ -1,0 +1,46 @@
+{
+ "Qwen/Qwen3.5-4B": {
+  "served_params": 4205751296,
+  "excluded_params": 454113792
+ },
+ "Qwen/Qwen3.5-9B": {
+  "served_params": 8953803264,
+  "excluded_params": 699301104
+ },
+ "Mapika/decider-2b": {
+  "served_params": 1881825088,
+  "excluded_params": 0
+ },
+ "internlm/Intern-Decision-4B": {
+  "served_params": 4205751296,
+  "excluded_params": 333514240
+ },
+ "convaiinnovations/laya": {
+  "served_params": 421293830,
+  "excluded_params": 0
+ },
+ "jaredpalmer/kev-0.8b": {
+  "served_params": 763215680,
+  "excluded_params": 0
+ },
+ "answerdotai/ModernBERT-base": {
+  "served_params": 149655232,
+  "excluded_params": 0
+ },
+ "Mapika/decider-4b": {
+  "served_params": 4205751296,
+  "excluded_params": 0
+ },
+ "Qwen/Qwen3.5-2B": {
+  "served_params": 1881825088,
+  "excluded_params": 392244736
+ },
+ "llm-semantic-router/Decision-1.0-Lux-9B": {
+  "served_params": 7940895744,
+  "excluded_params": 0
+ },
+ "Qwen/Qwen3.5-0.8B-Base": {
+  "served_params": 752393024,
+  "excluded_params": 121045760
+ }
+}

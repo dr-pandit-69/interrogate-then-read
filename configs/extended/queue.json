@@ -1,0 +1,1063 @@
+[
+ {
+  "run_id": "medagent_dev_paired_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "paired",
+   "obs_mode": "never",
+   "paired": true,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json",
+  "episodes": [
+   "task1_17",
+   "task1_8",
+   "task1_23",
+   "task1_20",
+   "task1_30",
+   "task2_26",
+   "task2_18",
+   "task2_24",
+   "task2_19",
+   "task2_15",
+   "task3_27",
+   "task3_30",
+   "task3_22",
+   "task3_20",
+   "task3_10",
+   "task4_21",
+   "task4_12",
+   "task4_13",
+   "task4_27",
+   "task4_11",
+   "task5_3",
+   "task5_30",
+   "task5_10",
+   "task5_18",
+   "task5_15",
+   "task6_27",
+   "task6_28",
+   "task6_29",
+   "task6_12",
+   "task6_10",
+   "task7_15",
+   "task7_18",
+   "task7_19",
+   "task7_29",
+   "task7_14",
+   "task8_20",
+   "task8_26",
+   "task8_9",
+   "task8_28",
+   "task8_14",
+   "task9_17",
+   "task9_26",
+   "task9_2",
+   "task9_8",
+   "task9_30",
+   "task10_26",
+   "task10_17",
+   "task10_23",
+   "task10_5",
+   "task10_16"
+  ]
+ },
+ {
+  "run_id": "medagent_dev_full_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full",
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_fullR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_neverR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "never4",
+   "obs_mode": "never",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4r0_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4r30_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": 0.273914167990936,
+   "read_rate_label": "30",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4r60_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": 0.2368687036160548,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_thresh4r60_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "thresh4",
+   "obs_mode": "thresh",
+   "tau": 0.6225317120552063,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_full_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full",
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_fullR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_neverR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "never4",
+   "obs_mode": "never",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_threshR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "thresh4",
+   "obs_mode": "thresh",
+   "tau": 0.6225317120552063,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_mask1_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "mask",
+   "obs_mode": "mask",
+   "mask_w": 1,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_llmreadR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "llm_read4",
+   "obs_mode": "llm_read",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_summR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "summ4",
+   "obs_mode": "summ",
+   "summ_k": 60,
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_full_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full",
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_fullR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_neverR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "never4",
+   "obs_mode": "never",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_full_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full",
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_fullR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_neverR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "never4",
+   "obs_mode": "never",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_threshR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "thresh4",
+   "obs_mode": "thresh",
+   "tau": 0.6225317120552063,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_mask1_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "mask",
+   "obs_mode": "mask",
+   "mask_w": 1,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_llmreadR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "llm_read4",
+   "obs_mode": "llm_read",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_summR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "summ4",
+   "obs_mode": "summ",
+   "summ_k": 60,
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_threshR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "thresh4",
+   "obs_mode": "thresh",
+   "tau": 0.6225317120552063,
+   "read_rate_label": "60",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_mask1_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "mask",
+   "obs_mode": "mask",
+   "mask_w": 1,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_llmreadR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "llm_read4",
+   "obs_mode": "llm_read",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_summR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "summ4",
+   "obs_mode": "summ",
+   "summ_k": 60,
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_lexR_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "lexcard4",
+   "obs_mode": "never",
+   "card_variant": "lexical",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_lexR_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "lexcard4",
+   "obs_mode": "never",
+   "card_variant": "lexical",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_lexR_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "lexcard4",
+   "obs_mode": "never",
+   "card_variant": "lexical",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4selfr0_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4selfr30_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": 0.2798994353337259,
+   "read_rate_label": "30",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_dev_itr4selfr60_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": 0.23401959956534782,
+   "read_rate_label": "60",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "dev",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4dec4b_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_dec4b",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_dec4b.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "decider-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4dec4b_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_dec4b",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_dec4b.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "decider-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4dec4b_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_dec4b",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_dec4b.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "decider-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4laya_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_laya",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_laya.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "laya",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4laya_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_laya",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_laya.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "laya",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4laya_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_laya",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_laya.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "laya",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4self_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4self_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4self_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_self",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_self.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "self",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4intern_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_intern",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_intern.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "intern-decision-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4intern_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_intern",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_intern.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "intern-decision-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4intern_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_intern",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_intern.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "intern-decision-4b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4kev_s0",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_kev",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_kev.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "kev-0.8b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 0,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4kev_s1",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_kev",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_kev.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "kev-0.8b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 1,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ },
+ {
+  "run_id": "medagent_test_itr4kev_s2",
+  "bench": "medagent",
+  "cls": "extended",
+  "threads": 16,
+  "cfg": {
+   "method": "itr4_kev",
+   "obs_mode": "gate",
+   "dtv": true,
+   "controller": "./configs/extended/controller_medagent_kev.pkl",
+   "theta": Infinity,
+   "read_rate_label": "0",
+   "reader": "kev-0.8b",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "agent_max_tokens": 512
+  },
+  "seed": 2,
+  "split": "test",
+  "env_mode": "medagent",
+  "split_file": "configs/extended/medagent_splits.json"
+ }
+]

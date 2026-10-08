@@ -1,0 +1,287 @@
+[
+ {
+  "run_id": "lat_p7_sciw_full",
+  "setting": "sciw",
+  "label": "Full",
+  "bench": "scienceworld",
+  "cls": "full",
+  "cfg": {
+   "method": "full"
+  },
+  "env_mode": "sciw_menu",
+  "episodes": [
+   "grow-fruit::83",
+   "boil::14",
+   "change-the-state-of-matter-of::14",
+   "chemistry-mix::17",
+   "chemistry-mix-paint-secondary-color::19",
+   "chemistry-mix-paint-tertiary-color::19",
+   "find-animal::207",
+   "find-living-thing::207",
+   "find-non-living-thing::207",
+   "find-plant::207",
+   "freeze::14"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_sciw_fullpr",
+  "setting": "sciw",
+  "label": "Full+R",
+  "bench": "scienceworld",
+  "cls": "cards",
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7,
+   "s1_menu": true
+  },
+  "env_mode": "sciw_menu",
+  "episodes": [
+   "grow-fruit::83",
+   "boil::14",
+   "change-the-state-of-matter-of::14",
+   "chemistry-mix::17",
+   "chemistry-mix-paint-secondary-color::19",
+   "chemistry-mix-paint-tertiary-color::19",
+   "find-animal::207",
+   "find-living-thing::207",
+   "find-non-living-thing::207",
+   "find-plant::207",
+   "freeze::14"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_sciw_mask",
+  "setting": "sciw",
+  "label": "Mask",
+  "bench": "scienceworld",
+  "cls": "full",
+  "cfg": {
+   "method": "mask",
+   "mask_w": 3
+  },
+  "env_mode": "sciw_menu",
+  "episodes": [
+   "grow-fruit::83",
+   "boil::14",
+   "change-the-state-of-matter-of::14",
+   "chemistry-mix::17",
+   "chemistry-mix-paint-secondary-color::19",
+   "chemistry-mix-paint-tertiary-color::19",
+   "find-animal::207",
+   "find-living-thing::207",
+   "find-non-living-thing::207",
+   "find-plant::207",
+   "freeze::14"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_sciw_itrv3",
+  "setting": "sciw",
+  "label": "ITR",
+  "bench": "scienceworld",
+  "cls": "cards",
+  "cfg": {
+   "method": "itr3",
+   "obs_mode": "gate",
+   "controller": "./configs/main/controller_sciw.pkl",
+   "theta": 0.7190546921805397,
+   "read_rate_label": "60",
+   "L0": 58,
+   "repair": "s1",
+   "tau_r": 0.7,
+   "s1_menu": true
+  },
+  "env_mode": "sciw_menu",
+  "episodes": [
+   "grow-fruit::83",
+   "boil::14",
+   "change-the-state-of-matter-of::14",
+   "chemistry-mix::17",
+   "chemistry-mix-paint-secondary-color::19",
+   "chemistry-mix-paint-tertiary-color::19",
+   "find-animal::207",
+   "find-living-thing::207",
+   "find-non-living-thing::207",
+   "find-plant::207",
+   "freeze::14"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_sciw_never",
+  "setting": "sciw",
+  "label": "Never",
+  "bench": "scienceworld",
+  "cls": "cards",
+  "cfg": {
+   "method": "never3",
+   "obs_mode": "never",
+   "L0": 58,
+   "repair": "s1",
+   "tau_r": 0.7,
+   "s1_menu": true
+  },
+  "env_mode": "sciw_menu",
+  "episodes": [
+   "grow-fruit::83",
+   "boil::14",
+   "change-the-state-of-matter-of::14",
+   "chemistry-mix::17",
+   "chemistry-mix-paint-secondary-color::19",
+   "chemistry-mix-paint-tertiary-color::19",
+   "find-animal::207",
+   "find-living-thing::207",
+   "find-non-living-thing::207",
+   "find-plant::207",
+   "freeze::14"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_webhtml_full",
+  "setting": "webhtml",
+  "label": "Full",
+  "bench": "webshop",
+  "cls": "full",
+  "cfg": {
+   "method": "full"
+  },
+  "env_mode": "html",
+  "episodes": [
+   "fixed_686",
+   "fixed_985",
+   "fixed_681",
+   "fixed_1235",
+   "fixed_994",
+   "fixed_1104",
+   "fixed_1310",
+   "fixed_958",
+   "fixed_1191",
+   "fixed_1157",
+   "fixed_667"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_webhtml_fullpr",
+  "setting": "webhtml",
+  "label": "Full+R",
+  "bench": "webshop",
+  "cls": "cards",
+  "cfg": {
+   "method": "full_r",
+   "repair": "s1",
+   "tau_r": 0.7
+  },
+  "env_mode": "html",
+  "episodes": [
+   "fixed_686",
+   "fixed_985",
+   "fixed_681",
+   "fixed_1235",
+   "fixed_994",
+   "fixed_1104",
+   "fixed_1310",
+   "fixed_958",
+   "fixed_1191",
+   "fixed_1157",
+   "fixed_667"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_webhtml_mask",
+  "setting": "webhtml",
+  "label": "Mask",
+  "bench": "webshop",
+  "cls": "full",
+  "cfg": {
+   "method": "mask",
+   "mask_w": 1
+  },
+  "env_mode": "html",
+  "episodes": [
+   "fixed_686",
+   "fixed_985",
+   "fixed_681",
+   "fixed_1235",
+   "fixed_994",
+   "fixed_1104",
+   "fixed_1310",
+   "fixed_958",
+   "fixed_1191",
+   "fixed_1157",
+   "fixed_667"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_webhtml_itrv3",
+  "setting": "webhtml",
+  "label": "ITR",
+  "bench": "webshop",
+  "cls": "cards",
+  "cfg": {
+   "method": "itr3",
+   "obs_mode": "gate",
+   "controller": "./configs/main/controller_webhtml.pkl",
+   "theta": 0.5322916853519987,
+   "read_rate_label": "60",
+   "L0": 58,
+   "card_variant": "a1",
+   "option_line": true,
+   "repair": "s1",
+   "tau_r": 0.7
+  },
+  "env_mode": "html",
+  "episodes": [
+   "fixed_686",
+   "fixed_985",
+   "fixed_681",
+   "fixed_1235",
+   "fixed_994",
+   "fixed_1104",
+   "fixed_1310",
+   "fixed_958",
+   "fixed_1191",
+   "fixed_1157",
+   "fixed_667"
+  ],
+  "split": "latency_p7"
+ },
+ {
+  "run_id": "lat_p7_webhtml_never",
+  "setting": "webhtml",
+  "label": "Never",
+  "bench": "webshop",
+  "cls": "cards",
+  "cfg": {
+   "method": "never3",
+   "obs_mode": "never",
+   "L0": 58,
+   "card_variant": "a1",
+   "option_line": true,
+   "repair": "s1",
+   "tau_r": 0.7
+  },
+  "env_mode": "html",
+  "episodes": [
+   "fixed_686",
+   "fixed_985",
+   "fixed_681",
+   "fixed_1235",
+   "fixed_994",
+   "fixed_1104",
+   "fixed_1310",
+   "fixed_958",
+   "fixed_1191",
+   "fixed_1157",
+   "fixed_667"
+  ],
+  "split": "latency_p7"
+ }
+]
